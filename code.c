@@ -16,7 +16,7 @@ int main()
             break;
         }
     }
-    if (flag == 0)
+    if ((flag == 0) && (num != 1) || (num == 2) || (num == 3))
         printf("%d is a prime number.", num);
     else
         printf("%d is not a prime number.", num);
